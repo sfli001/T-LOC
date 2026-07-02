@@ -17,19 +17,19 @@ Example Usage
 --------------------------------
 Run T-LOC with: sequenced fastq files with T-DNA insertion, genome fasta files,  TDNA fasta files, 
 
-        python T-LOC.py  --fastq samples_1.fq.gz,samples_2.fq.gz --genome Reference.fa  --TDNA TDNA.fa --ouput outputfolder
+        python T-LOC.py  --fastq samples_1.fq.gz,samples_2.fq.gz --genome Reference.fa  --TDNA TDNA.fa --output outputfolder
 
 Run T-LOC with: bam files alignment to both reference and TDNA, genome fasta files,  TDNA fasta files,
 
-        python T-LOC.py  --bamR samples_Ref.bam --bamT samples_TDNA.bam --genome Reference.fa  --TDNA TDNA.fa --ouput outputfolder
+        python T-LOC.py  --bamR samples_Ref.bam --bamT samples_TDNA.bam --genome Reference.fa  --TDNA TDNA.fa --output outputfolder
 
 Run T-LOC with: sequenced fastq files with T-DNA insertion,  sequenced fastq files without T-DNA insertion as control, genome fasta files,  TDNA fasta files
 
-        python T-LOC.py  --fastq samples_1.fq.gz,samples_2.fq.gz --genome Reference.fa  --TDNA TDNA.fa --control_fastq control_s1_1.fq.gz,control_s1_2.fq.gz:control_s2_1.fq.gz,control_s2_2.fq.gz --ouput outputfolder
+        python T-LOC.py  --fastq samples_1.fq.gz,samples_2.fq.gz --genome Reference.fa  --TDNA TDNA.fa --control_fastq control_s1_1.fq.gz,control_s1_2.fq.gz:control_s2_1.fq.gz,control_s2_2.fq.gz --output outputfolder
 
 Run T-LOC with: sequenced fastq files with T-DNA insertion,  bam files alignment to reference without T-DNA insertion as control, genome fasta files,  TDNA fasta files
 
-        python T-LOC.py  --fastq samples_1.fq.gz,samples_2.fq.gz --genome Reference.fa  --TDNA TDNA.fa --control_bamR control_s1.sam,control_s2.sam --ouput outputfolder
+        python T-LOC.py  --fastq samples_1.fq.gz,samples_2.fq.gz --genome Reference.fa  --TDNA TDNA.fa --control_bamR control_s1.sam,control_s2.sam --output outputfolder
 
 
 Required Parameters
@@ -71,7 +71,7 @@ Optional Parameters
 		 Whether to resume previous run. The default is true
 	--Mosaic_length: 
 		the length of output sequences of each mosaic side
-	--ouptut, -o
+	--output, -o
                 The output folder. The default is current directory
  
 

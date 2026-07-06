@@ -71,6 +71,8 @@ Optional Parameters
 		 Whether to resume previous run. The default is true
 	--Mosaic_length: 
 		the length of output sequences of each mosaic side
+	--threads:
+		The number of threads used for bwa and samtools. The default value is 1.
 	--ouptut, -o
                 The output folder. The default is current directory
  
